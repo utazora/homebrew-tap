@@ -1,8 +1,8 @@
 class Utazora < Formula
   desc "One chat room for all your AIs"
   homepage "https://utazora.com/"
-  url "https://github.com/utazora/utazora/archive/refs/tags/v0.5.2.tar.gz"
-  sha256 "56e1dd64b3646ae85698af8ce5f2049cd40a34ff10f1ee323d185db3c979f76f"
+  url "https://github.com/utazora/utazora/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "e5645a69c7ca865c8bbe186bda0f9e90b34eaa98bb75b8b77f885477f89735ec"
   license "MIT"
   version_scheme 1
 
